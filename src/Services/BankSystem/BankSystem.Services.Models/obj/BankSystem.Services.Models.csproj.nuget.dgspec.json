@@ -1,0 +1,245 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Services\\BankSystem\\BankSystem.Services.Models\\BankSystem.Services.Models.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj",
+        "projectName": "BankSystem.Common",
+        "projectPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj",
+        "packagesPath": "C:\\Users\\sylva\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\sylva\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp2.2"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp2.2": {
+            "framework": "netcoreapp2.2",
+            "targetAlias": "netcoreapp2.2",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "netcoreapp2.2": {
+          "framework": "netcoreapp2.2",
+          "targetAlias": "netcoreapp2.2",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.NETCore.App": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.2.0, )",
+              "autoReferenced": true
+            },
+            "Sendgrid": {
+              "target": "Package",
+              "version": "[9.10.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Data\\BankSystem\\BankSystem.Models\\BankSystem.Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Data\\BankSystem\\BankSystem.Models\\BankSystem.Models.csproj",
+        "projectName": "BankSystem.Models",
+        "projectPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Data\\BankSystem\\BankSystem.Models\\BankSystem.Models.csproj",
+        "packagesPath": "C:\\Users\\sylva\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Data\\BankSystem\\BankSystem.Models\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\sylva\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp2.2"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp2.2": {
+            "framework": "netcoreapp2.2",
+            "targetAlias": "netcoreapp2.2",
+            "projectReferences": {
+              "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj": {
+                "projectPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "netcoreapp2.2": {
+          "framework": "netcoreapp2.2",
+          "targetAlias": "netcoreapp2.2",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.NETCore.App": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.2.0, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Services\\BankSystem\\BankSystem.Services.Models\\BankSystem.Services.Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Services\\BankSystem\\BankSystem.Services.Models\\BankSystem.Services.Models.csproj",
+        "projectName": "BankSystem.Services.Models",
+        "projectPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Services\\BankSystem\\BankSystem.Services.Models\\BankSystem.Services.Models.csproj",
+        "packagesPath": "C:\\Users\\sylva\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Services\\BankSystem\\BankSystem.Services.Models\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\sylva\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp2.2"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp2.2": {
+            "framework": "netcoreapp2.2",
+            "targetAlias": "netcoreapp2.2",
+            "projectReferences": {
+              "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj": {
+                "projectPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Common\\BankSystem.Common\\BankSystem.Common.csproj"
+              },
+              "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Data\\BankSystem\\BankSystem.Models\\BankSystem.Models.csproj": {
+                "projectPath": "C:\\Users\\sylva\\Pictures\\Projects\\BankSystem\\src\\Data\\BankSystem\\BankSystem.Models\\BankSystem.Models.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "netcoreapp2.2": {
+          "framework": "netcoreapp2.2",
+          "targetAlias": "netcoreapp2.2",
+          "dependencies": {
+            "Microsoft.NETCore.App": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.2.0, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
